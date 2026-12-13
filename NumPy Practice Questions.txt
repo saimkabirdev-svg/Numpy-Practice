@@ -1,0 +1,74 @@
+Task 1 — Array Creation & Fundamentals
+Easy
+
+- Create 1D, 2D and 3D arrays.
+- Create arrays using zeros(), ones(), arange() and linspace().
+- Check ndim, shape, size and dtype.
+  
+  Task 2 — Indexing & Slicing
+  Easy
+- Access individual elements.
+- Extract rows and columns.
+- Perform slicing on 1D and 2D arrays.
+- Access specific elements using negative indexing.
+  
+  Task 3 — Reshaping & Array Manipulation
+  Easy–Medium
+- Use reshape() and flatten().
+- Use ravel() and transpose().
+- Explore concatenate(), vstack() and hstack().
+- Understand copies and views.
+  
+  Task 4 — Mathematical Operations
+  Medium
+- Perform addition, subtraction, multiplication and division.
+- Use sqrt(), power() and abs().
+- Apply sum(), mean(), min() and max().
+- Understand the axis parameter.
+  
+  Task 5 — Broadcasting & Filtering
+  Medium
+- Perform broadcasting between arrays.
+- Apply conditional filtering.
+- Use Boolean indexing.
+- Use fancy indexing.
+  
+  Task 6 — Statistical Operations
+  Medium
+- Calculate mean, median and standard deviation.
+- Calculate variance and percentiles.
+- Use sort(), argsort() and unique().
+- Find maximum and minimum positions.
+  
+  Task 7 — Random Numbers & Missing Values
+  Medium–Hard
+- Generate random integers and floats.
+- Set a random seed.
+- Generate random samples.
+- Detect and handle missing values using isnan() and nanmean().
+  
+  Task 8 — Linear Algebra
+  Hard
+- Perform matrix multiplication.
+- Use dot() and matmul().
+- Calculate transpose.
+- Calculate determinant and inverse.
+- Understand matrix dimensions.
+  
+  Task 9 — Mini Data Analysis Challenge
+  Hard
+- Work with a numerical dataset.
+- Calculate statistical summaries.
+- Filter records using multiple conditions.
+- Normalize numerical values.
+- Identify the highest and lowest performing records.
+  
+  Task 10 — NumPy ML Preparation Challenge
+  Hard
+- Generate a synthetic dataset.
+- Separate features and target values.
+- Perform data preprocessing.
+- Handle missing values.
+- Normalize features.
+- Calculate a simple prediction using matrix operations.
+- Evaluate prediction errors using NumPy.
